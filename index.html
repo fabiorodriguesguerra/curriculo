@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fabio Rodrigues Guerra — Currículo</title>
+<meta name="description" content="Currículo de Fabio Rodrigues Guerra, estudante de Engenharia de Computação (UNIVESP).">
+
+<!-- OpenGraph -->
+<meta property="og:title" content="Fabio Rodrigues Guerra — Currículo">
+<meta property="og:description" content="Estudante de Engenharia de Computação | Python, Django, Java">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #fafaf9;
+    --ink: #16181c;
+    --ink-soft: #52585f;
+    --line: #dcdedf;
+    --accent: #2f5d50;
+    --accent-soft: #e7efec;
+    --mono: 'JetBrains Mono', monospace;
+    --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --max-w: 760px;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 72px 24px 64px;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 56px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .id-block h1 {
+    font-size: 2.1rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0 0 6px;
+  }
+
+  .id-block .role {
+    font-family: var(--mono);
+    font-size: 0.92rem;
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  .contact-block {
+    font-size: 0.86rem;
+    color: var(--ink-soft);
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-family: var(--mono);
+  }
+
+  .contact-block a {
+    color: var(--ink-soft);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .contact-block a:hover,
+  .contact-block a:focus-visible {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+
+  /* ---------- Sections ---------- */
+  section { margin-bottom: 44px; }
+
+  .section-label {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .section-label::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+
+  .summary {
+    font-size: 1.02rem;
+    color: var(--ink-soft);
+    max-width: 62ch;
+  }
+
+  /* ---------- Entries (education / projects) ---------- */
+  .entry {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 18px;
+    margin-bottom: 26px;
+  }
+
+  .entry:last-child { margin-bottom: 0; }
+
+  .entry-date {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    color: var(--ink-soft);
+    padding-top: 2px;
+  }
+
+  .entry-title {
+    font-weight: 600;
+    font-size: 1rem;
+    margin: 0 0 3px;
+  }
+
+  .entry-sub {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+
+  .entry-desc {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+  }
+
+  .entry-desc ul {
+    margin: 8px 0 0;
+    padding-left: 18px;
+  }
+
+  .entry-desc li { margin-bottom: 4px; }
+
+  .stack-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+
+  .stack-tags span {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 3px 9px;
+    border-radius: 3px;
+  }
+
+  .entry a.project-link {
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+  }
+
+  /* ---------- Skills ---------- */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .skills-group h3 {
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+
+  .skills-group .stack-tags { margin-top: 0; }
+
+  /* ---------- Footer ---------- */
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 0.76rem;
+    color: var(--ink-soft);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  footer a { color: var(--ink-soft); }
+
+  /* ---------- Print button ---------- */
+  .print-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    background: var(--ink);
+    color: var(--bg);
+    border: none;
+    padding: 9px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .print-btn:hover { background: var(--accent); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 600px) {
+    .wrap { padding: 48px 18px 48px; }
+    header { flex-direction: column; }
+    .contact-block { text-align: left; align-items: flex-start; }
+    .entry { grid-template-columns: 1fr; gap: 4px; }
+    .print-btn { display: none; }
+  }
+
+  /* ---------- Print ---------- */
+  @media print {
+    .print-btn { display: none; }
+    body { background: #fff; }
+    .wrap { padding: 0; max-width: 100%; }
+    a { color: var(--ink) !important; }
+    section { break-inside: avoid; }
+  }
+
+  /* ---------- Reduced motion ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  /* ---------- Focus visibility ---------- */
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+</style>
+</head>
+<body>
+
+<button class="print-btn" onclick="window.print()">↓ salvar como PDF</button>
+
+<div class="wrap">
+
+  <header>
+    <div class="id-block">
+      <h1>Fabio Rodrigues Guerra</h1>
+      <div class="role">Estudante de Engenharia de Computação — UNIVESP</div>
+    </div>
+    <div class="contact-block">
+      <a href="mailto:fabioguerrra@hotmail.com">fabioguerrra@hotmail.com</a>
+      <a href="https://github.com/fabiorodriguesguerra" target="_blank" rel="noopener">github.com/fabiorodriguesguerra</a>
+      <a href="https://www.linkedin.com/in/fabio-guerra-64364329/" target="_blank" rel="noopener">linkedin.com/in/fabio-guerra</a>
+      <span>Leme, SP — Brasil</span>
+    </div>
+  </header>
+
+  <section>
+    <div class="section-label">sobre</div>
+    <p class="summary">
+      Estudante de Engenharia de Computação pela UNIVESP, com formação em Administração e experiência profissional no setor público. Possui experiência prática com Python, automação de tarefas e desenvolvimento de aplicações web, incluindo projetos com Flask, Django e bancos de dados relacionais. Atualmente aprofundando conhecimentos em C++, estruturas de dados e fundamentos de arquitetura de computadores, com interesse em desenvolvimento de software, automação e inteligência artificial.
+    </p>
+  </section>
+
+  <section>
+    <div class="section-label">formação</div>
+    <div class="entry">
+      <div class="entry-date">[2025 - em andamento] </div>
+      <div>
+        <p class="entry-title">Engenharia de Computação</p>
+        <p class="entry-sub">UNIVESP — Universidade Virtual do Estado de São Paulo</p>
+        <p class="entry-desc">
+          Cursando disciplinas de estrutura de dados, sistemas operacionais, arquitetura de computadores,
+          engenharia de software, matemática discreta e desenvolvimento web (Django).
+        </p>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="entry-date">[2026]</div>
+      <div>
+        <p class="entry-title">Certificação Java OOP</p>
+        <p class="entry-sub">IFSP — Instituto Federal de São Paulo</p>
+        <p class="entry-desc">Carga horária de 56 horas, com aproveitamento máximo.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-date">[2010-2013]</div>
+      <div>
+        <p class="entry-title">Graduação em Administração de Empresas</p>
+        <p class="entry-sub">Anhanguera Educacional</p>
+        <p class="entry-desc">Bacharelado em Administração de Empresas pela Faculdade Anhanguera.</p>
+      </div>
+    </div>
+
+
+  </section>
+
+
+<! -- experiência profissional 
+
+-->
+
+  <section>
+    <div class="section-label">experiência profissional</div>
+    <div class="entry">
+      <div class="entry-date">[2012 - atualmente] </div>
+      <div>
+        <p class="entry-title">Agente Administrativo</p>
+        <p class="entry-sub">Prefeitura do Município de Leme</p>
+        <p class="entry-desc">
+         Atuação como Agente Administrativo na Prefeitura Municipal de Leme, com experiência em diferentes setores da administração pública. Atividades incluem digitação e organização de laudos de exames de imagem, agendamento de exames de mamografia, atendimento e rotinas administrativas.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+  <section>
+    <div class="section-label">projetos</div>
+
+    <div class="entry">
+      <div class="entry-date">[2026]</div>
+      <div>
+        <p class="entry-title">Sistema de Agendamento de Exames de Ultrassonografia</p>
+        <p class="entry-sub">projeto pessoal</p>
+        <p class="entry-desc">
+          Aplicação web completa para agendamento de consultas: geração de horários, agenda visual, relatórios
+          e verificação de disponibilidade em tempo real via <code>fetch</code>.
+        </p>
+        <div class="stack-tags">
+          <span>Flask</span><span>SQLAlchemy</span><span>SQLite</span><span>Bootstrap 5</span><span>JavaScript</span>
+        </div>
+        <p><a class="project-link" href="https://github.com/fabiorodriguesguerra/agendamento-exames" target="_blank" rel="noopener">ver repositório →</a></p>
+      </div>
+    </div>
+
+
+     <div class="entry">
+      <div class="entry-date">[2026]</div>
+      <div>
+        <p class="entry-title">Sistema de Controle de Prontuários SISCOLO</p>
+        <p class="entry-sub">projeto pessoal</p>
+        <p class="entry-desc">
+          Aplicação web para gerenciamento de prontuários, com cadastro e consulta de pacientes e persistência dos dados em banco relacional. Desenvolvido como projeto prático para aprofundamento no framework Django.
+        </p>
+        <div class="stack-tags">
+          <span>Django</span><span>SQLite</span><span>Bootstrap 5</span>
+        </div>
+        <p><a class="project-link" href="https://github.com/fabiorodriguesguerra/controle-siscolo" target="_blank" rel="noopener">ver repositório →</a></p>
+      </div>
+    </div>
+
+
+    <div class="entry">
+      <div class="entry-date">[2024]</div>
+      <div>
+        <p class="entry-title">Automação de laudos radiológicos</p>
+        <p class="entry-sub">ambiente de trabalho — RPACS</p>
+        <p class="entry-desc">
+          Ferramenta de automação por atalhos de teclado para expansão automática de texto em laudos, incluindo
+          script de captura de teclas para análise de uso.
+        </p>
+        <div class="stack-tags">
+          <span>Python</span><span>Automação</span>
+        </div>
+      </div>
+    </div>
+
+   
+  </section>
+
+  <section>
+    <div class="section-label">habilidades</div>
+    <div class="skills-grid">
+      <div class="skills-group">
+        <h3>Linguagens</h3>
+        <div class="stack-tags">
+          <span>Python</span><span>Java</span>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h3>Web</h3>
+        <div class="stack-tags">
+          <span>Flask</span><span>Django</span><span>HTML/CSS</span>
+        </div>
+      </div>
+      <div class="skills-group">
+        <h3>Ferramentas</h3>
+        <div class="stack-tags">
+          <span>Git</span><span>Linux (Fedora)</span><span>SQLite</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Última atualização: [Agosto/2026]</span>
+    <a href="https://github.com/[seu-usuario]/[repo-do-curriculo]" target="_blank" rel="noopener">código-fonte no GitHub</a>
+  </footer>
+
+</div>
+
+</body>
+</html>
